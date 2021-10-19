@@ -13,7 +13,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 
 ## 2 - Git
 
-3. Abrir janela do Git Bash dentro do diretório do projeto (garantir que ao iniciar nova atividade a branch a ser usada seja a dev);
+3. Abrir janela do Git Bash dentro do diretório do projeto (garantir que ao iniciar nova atividade a branch a ser usada seja a dev);               
 ![git_1](https://user-images.githubusercontent.com/74792203/137923489-c554973d-6bb8-48bd-a2db-f53a035d5472.jpg)
 
 4. Rodar o comando "git fetch --all" para atualizar sua árvore de commits e branchs de acordo com o GitHub; 
