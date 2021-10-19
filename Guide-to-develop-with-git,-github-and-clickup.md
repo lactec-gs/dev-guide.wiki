@@ -6,6 +6,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 
 * Para cada card do clickup relacionado ao desenvolvimento de software, este guia deverá ser seguido.
 
-1. Ao iniciar nova atividade, mover card do click up para "Em progresso".
+1. Ao iniciar nova atividade, mover card do click up para "Em progresso";
 ![clickup_1](https://user-images.githubusercontent.com/74792203/137919237-0beaefb6-8d53-402d-8b52-5e40e291ba45.jpg)
-
+2. Abrir janela do card e copiar seu "Task ID";
+![clickup_2](https://user-images.githubusercontent.com/74792203/137919792-f5f9aed5-01eb-423a-b842-d9b8aafe05d5.jpg)
