@@ -25,7 +25,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 6. Também garantir que a branch dev local esteja no mesmo ponto que a branch dev do GitHub (remotes/origin/dev);
 ![git_2](https://user-images.githubusercontent.com/74792203/137922099-266845ab-7870-440d-9c7c-1fc95d11f8b1.jpg)
 
-7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub, caso contrário pular para o ítem 10. 
+7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub, caso contrário pular para o **ítem 10**. 
 8. Selecionar **o commit** da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";              
 ![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
 
@@ -46,3 +46,32 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 
 13. Feito o check out na nova branch a árvore de commits deverá ficar como mostra a figura a seguir (Com a nova branch em negrito no mesmo ponto da branch dev):
 ![git_11](https://user-images.githubusercontent.com/74792203/137935859-d59a228a-77dd-47b6-87fe-aa58080af866.jpg)
+
+14. Agora podemos fazer as mudanças e implementações que a atividade exige. O ideal é que sejam sempre feitos commits de tempos em tempos. Para isso vamos rodar o comando "**git gui**". Este comando abrirá uma nova janela, listando todos os arquivos editados ou criados;
+![git_12](https://user-images.githubusercontent.com/74792203/137937399-6a41d817-3fbc-495d-9903-ee3c2bc64b89.jpg)
+
+15. A janela do **git gui** aberta será como a mostrada na figura a seguir. E conterá os arquivos editados/criados, as alterações destacadas nestes arquivos, os arquivos que você deseja comitar, e um espaço para preenchimento da mensagem de comit (obrigatória):                                                                
+![git_13](https://user-images.githubusercontent.com/74792203/137943087-679b1184-30b2-48dc-852e-72f0347aeeba.jpg)
+
+16. Para adicionar um arquivo ao commit, você deverá clicar no ícone do arquivo na lista de arquivos alterados. Uma vez clicado no ícone, este arquivo será removido do quadro "**Unstaged Changes**" e será adicionado ao quadro "**Staged Changes (Will commit)**", conforme mostra a figura a seguir:
+![git_14](https://user-images.githubusercontent.com/74792203/137942703-5b8db783-f4ce-4b11-9dfc-3b4454b957f0.jpg)
+
+17. O próximo passo será digitar uma mensagem ao commit e clicar em "**Commit**". A mensagem poderá seguir os seguintes padrões:
+- **Com prefixo INT**: Que padroniza os commits de tempos em tempos, os quais não representam a finalização da atividade.                      
+INT: Alterações.
+- **Com prefixo FET**: Que representa os commits de uma nova **FEATURE**, ou atividade. Este deverá ser o commit final da atividade.    
+FET: Alterações.
+- **Com prefixo FIX**: Que representa os commits de correção de **BUGS** e/ou **FALHAS** do sistema. Este deverá ser o commit final da atividade.    
+FIX: Alterações.                                                                                                                                
+![git_15](https://user-images.githubusercontent.com/74792203/137942447-08552c62-f808-4a1e-9c4c-5657151b4390.jpg)
+
+18. Uma vez feito o último commit da nova atividade poderemos enviar a branch para o servidor (Github). Para isto, executaremos o comando "**git push origin nome_da_branch**" no nosso caso, como mostra a figura a seguir:                                                                              
+![git_16](https://user-images.githubusercontent.com/74792203/137943803-dee0e2c6-ac46-4387-b45a-a81e85cf0e63.jpg)
+
+19. Para validar que o código foi enviado corretamente podemos abrir a janela de árvores de commit, com o comando "**gitk --all**" e validando que nossa branch encontra-se no mesmo ponto que a branch remota do GitHub, conforme mostra a figura a seguir:                                         
+![git_17](https://user-images.githubusercontent.com/74792203/137944490-22231901-8419-484a-8e9a-93a78f3decc0.jpg)
+
+## 3 - GitHub
+
+20. Depois de enviado o código ao GitHub, vamos criar um Pull Request no GitHub, para que o código seja revisado e integrado na branch dev. Vamos acessar o página do projeto no GitHub e clicar na aba "**Pull Requests**". Nesta aba serão listados os PR abertos. E também poderá ser visualizada a mensagem "CU-4b9rmm had recent pushes 7 minutes ago", com a opção "**Compare & pull request**". Deveremos clicar nessa opção.
+![github_1](https://user-images.githubusercontent.com/74792203/137945924-05dd9443-8a40-44dd-85e1-fbc622125a3e.jpg)
