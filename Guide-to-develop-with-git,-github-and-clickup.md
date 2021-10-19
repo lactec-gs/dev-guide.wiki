@@ -29,7 +29,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 7. Selecionar o commit da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";
 ![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
 
-8. Digitar o nome "dev", clicar em "Create" e confirmar o "Overwrite" da branch dev antiga conforme mostra figura a seguir; 
+8. Digitar o nome "dev", clicar em "Create" e confirmar o "Overwrite" da branch dev antiga conforme mostra figura a seguir;                 
 ![git_5](https://user-images.githubusercontent.com/74792203/137927932-a91234dc-7e86-46ea-a0ab-8e004d7c4d5f.jpg)
 * Lembrar que caso você esteja na branch dev local, deverá fazer o chekout para qualquer outra branch para que o "Overwrite" funcione. Logo após o "Overwrite" deverá retornar para branch dev local. O checkout entre as branches pode ser executado clicando-se sobre o nome da branch com o botão direito do mouse e selecionando a opção "Check out this branch", conforme a imagem a seguir:                           
 ![git_7](https://user-images.githubusercontent.com/74792203/137931704-afb34695-bf2b-464f-bd4f-6b10de4daa03.jpg)
