@@ -14,4 +14,5 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 ## 2 - Git
 
 3. Abrir janela do Git Bash dentro do diretório do projeto (garantir que ao iniciar nova atividade a branch a ser usada seja a DEV);
+
 ![git_1](https://user-images.githubusercontent.com/74792203/137921031-969e1e88-3b9a-4cd2-9fa8-850b7f4dfbfb.jpg)
