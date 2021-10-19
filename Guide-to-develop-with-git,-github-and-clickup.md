@@ -26,7 +26,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 ![git_2](https://user-images.githubusercontent.com/74792203/137922099-266845ab-7870-440d-9c7c-1fc95d11f8b1.jpg)
 
 6. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub. 
-7. Selecionar o commit da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";
+7. Selecionar o commit da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";              
 ![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
 
 8. Digitar o nome "dev", clicar em "Create" e confirmar o "Overwrite" da branch dev antiga conforme mostra figura a seguir;                 
