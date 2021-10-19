@@ -78,3 +78,6 @@ FIX: Alterações.
 
 21. Ao clicar na opção "**Compare & pull request**", será aberta a tela a seguir. Onde deveremos sempre selecionar as branches origem e destino, lembrando sempre que o destino deve ser sempre a branch dev. Deveremos também preencher o título do PR, o qual poderá conter a **TASK ID**, seguido do título da atividade no ClickUp. Em **reviewers **selecionar o desenvolvedor responsável por revisar seu código. E em Assignees clicar em **assign yourself**. E finalmente clicar em "**Create Pull Request**" Conforme mostra a figura a seguir:
 ![github_2](https://user-images.githubusercontent.com/74792203/137960727-47428ac9-6868-4047-81a2-c3d8a22256f9.jpg)
+
+22. Após criado o PR, podemos retornar ao click up e mover o card para "**In Review**", conforme mostra a figura a seguir:               
+![clickup_3](https://user-images.githubusercontent.com/74792203/137961233-290c07fb-dcd0-46f6-80bb-6d1c38ccf9d6.jpg)
