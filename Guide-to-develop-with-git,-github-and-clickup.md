@@ -75,3 +75,6 @@ FIX: Alterações.
 
 20. Depois de enviado o código ao GitHub, vamos criar um Pull Request no GitHub, para que o código seja revisado e integrado na branch dev. Vamos acessar o página do projeto no GitHub e clicar na aba "**Pull Requests**". Nesta aba serão listados os PR abertos. E também poderá ser visualizada a mensagem "CU-4b9rmm had recent pushes 7 minutes ago", com a opção "**Compare & pull request**". Deveremos clicar nessa opção.
 ![github_1](https://user-images.githubusercontent.com/74792203/137945924-05dd9443-8a40-44dd-85e1-fbc622125a3e.jpg)
+
+21. Ao clicar na opção "**Compare & pull request**", será aberta a tela a seguir. Onde deveremos sempre selecionar as branches origem e destino, lembrando sempre que o destino deve ser sempre a branch dev. Deveremos também preencher o título do PR, o qual poderá conter a **TASK ID**, seguido do título da atividade no ClickUp. Em **reviewers **selecionar o desenvolvedor responsável por revisar seu código. E em Assignees clicar em **assign yourself**. E finalmente clicar em "**Create Pull Request**" Conforme mostra a figura a seguir:
+![github_2](https://user-images.githubusercontent.com/74792203/137960727-47428ac9-6868-4047-81a2-c3d8a22256f9.jpg)
