@@ -14,8 +14,23 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 ## 2 - Git
 
 3. Abrir janela do Git Bash dentro do diretório do projeto (garantir que ao iniciar nova atividade a branch a ser usada seja a dev);
+![git_1](https://user-images.githubusercontent.com/74792203/137923489-c554973d-6bb8-48bd-a2db-f53a035d5472.jpg)
 
-![git_1](https://user-images.githubusercontent.com/74792203/137921031-969e1e88-3b9a-4cd2-9fa8-850b7f4dfbfb.jpg)
+4. Rodar o comando "git fetch --all" para atualizar sua árvore de commits e branchs de acordo com o GitHub; 
+![git_6](https://user-images.githubusercontent.com/74792203/137930085-4cdf1015-a9a2-4149-8702-9cd855f3a634.jpg)
 
-4. Também garantir que a branch dev local esteja no mesmo ponto que a branch dev do GitHub;
+4. Rodar o comando "gitk --all" para termos uma visualização da árvore de commits;
+![git_3](https://user-images.githubusercontent.com/74792203/137930714-ad6bbea9-8729-4456-a436-2df19dd4d141.jpg)
+
+5. Também garantir que a branch dev local esteja no mesmo ponto que a branch dev do GitHub (remotes/origin/dev);
 ![git_2](https://user-images.githubusercontent.com/74792203/137922099-266845ab-7870-440d-9c7c-1fc95d11f8b1.jpg)
+
+6. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub. 
+7. Selecionar o commit da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";
+![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
+
+8. Digitar o nome "dev", clicar em "Create" e confirmar o "Overwrite" da branch dev antiga conforme mostra figura a seguir; 
+![git_5](https://user-images.githubusercontent.com/74792203/137927932-a91234dc-7e86-46ea-a0ab-8e004d7c4d5f.jpg)
+* Lembrar que caso você esteja na branch dev local, deverá fazer o chekout para qualquer outra branch para que o "Overwrite" funcione. Logo após o "Overwrite" deverá retornar para branch dev local. O checkout entre as branches pode ser executado clicando-se sobre o nome da branch com o botão direito do mouse e selecionando a opção "Check out this branch", conforme a imagem a seguir:                           
+![git_7](https://user-images.githubusercontent.com/74792203/137931704-afb34695-bf2b-464f-bd4f-6b10de4daa03.jpg)
+* Outro detalhe importante é que você deverá ter todas as suas alterações comitadas antes de fazer o check out entre as branches;
