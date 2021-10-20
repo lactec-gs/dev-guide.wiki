@@ -1,1 +1,1 @@
-Bem vindo à página de Wiki do processo de desenvolvimento da Geossoluções.
+Bem vindo à página de Wiki do processo de desenvolvimento de software da Geossoluções.
