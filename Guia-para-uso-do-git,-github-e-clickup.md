@@ -14,6 +14,8 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 
 ## 2 - Git
 
+### Árvore de commits
+
 3. Abrir janela do Git Bash dentro do diretório do projeto (garantir que ao iniciar nova atividade a branch a ser usada seja a dev);               
 ![git_1](https://user-images.githubusercontent.com/74792203/138033321-cf77c676-609c-4fa0-931a-05af0e3d4fb6.jpg)
 
@@ -26,7 +28,9 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 6. Também garantir que a branch dev local esteja no mesmo ponto que a branch dev do GitHub (remotes/origin/dev);
 ![git_2](https://user-images.githubusercontent.com/74792203/137922099-266845ab-7870-440d-9c7c-1fc95d11f8b1.jpg)
 
-7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub executar os passos 8 e 9, caso contrário pular para o **passo 10**. 
+### Atualizando a branch local dev
+
+7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub executar os **passos 8 e 9**, caso contrário pular para o **passo 10**. 
 8. Selecionar **o commit** da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";              
 ![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
 
@@ -36,6 +40,7 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 ![git_7](https://user-images.githubusercontent.com/74792203/137931704-afb34695-bf2b-464f-bd4f-6b10de4daa03.jpg)
 * Outro detalhe importante é que você deverá ter todas as suas alterações comitadas antes de fazer o check out entre as branches;
 
+### Criação e Check Out da nova branch
 10. Com a branch dev (local) no mesmo ponto da branch dev (servidor GitHub), podemos criar a branch referente à nova atividade a ser executada. Selecionar **o commit** da branch dev local e clicar com o botão direito do mouse, selecionando a opção "**Create New Branch**";
 ![git_8](https://user-images.githubusercontent.com/74792203/137933612-115ce53f-656f-40e5-95b3-18e770cb86c7.jpg)
 
@@ -48,6 +53,8 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 13. Feito o check out na nova branch a árvore de commits deverá ficar como mostra a figura a seguir (Com a nova branch em negrito no mesmo ponto da branch dev):
 ![git_11](https://user-images.githubusercontent.com/74792203/137935859-d59a228a-77dd-47b6-87fe-aa58080af866.jpg)
 
+### Alterações e commits da nova atividade
+
 14. Agora podemos fazer as mudanças e implementações que a atividade exige. O ideal é que sejam sempre feitos commits de tempos em tempos. Para isso vamos rodar o comando "**git gui**". Este comando abrirá uma nova janela, listando todos os arquivos editados ou criados;
 ![git_12](https://user-images.githubusercontent.com/74792203/138032908-33fe526a-332e-4a97-956c-4029a48160ab.jpg)
 
@@ -56,6 +63,8 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 
 16. Para adicionar um arquivo ao commit, você deverá clicar no ícone do arquivo na lista de arquivos alterados. Uma vez clicado no ícone, este arquivo será removido do quadro "**Unstaged Changes**" e será adicionado ao quadro "**Staged Changes (Will commit)**", conforme mostra a figura a seguir:
 ![git_14](https://user-images.githubusercontent.com/74792203/137942703-5b8db783-f4ce-4b11-9dfc-3b4454b957f0.jpg)
+
+### Padrões de mensagens de commits
 
 17. O próximo passo será digitar uma mensagem ao commit e clicar em "**Commit**". A mensagem poderá seguir os seguintes padrões:
 - **Com prefixo INT**: Que padroniza os commits de tempos em tempos, os quais não representam a finalização da atividade.                      
@@ -66,6 +75,7 @@ FET: Alterações.
 FIX: Alterações.                                                                                                                                
 ![git_15](https://user-images.githubusercontent.com/74792203/137942447-08552c62-f808-4a1e-9c4c-5657151b4390.jpg)
 
+### Enviando as alterações para o GitHub
 18. Uma vez feito o último commit da nova atividade poderemos enviar a branch para o servidor (Github). Para isto, executaremos o comando "**git push origin nome_da_branch**" no nosso caso, como mostra a figura a seguir:                                                                              
 ![git_16](https://user-images.githubusercontent.com/74792203/138032758-3557243f-b45c-49a5-87ca-addbe44472e7.jpg)
 
