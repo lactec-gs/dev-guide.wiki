@@ -9,7 +9,7 @@ Este guia inicia a partir dos cards já definidos no ClickUp para cada sprint.
 1. Ao iniciar nova atividade, mover card do click up para "Em progresso";
 ![clickup_1](https://user-images.githubusercontent.com/74792203/138033440-fe9c00ab-6dc3-48e2-be7d-886d6c7aa361.jpg)
 2. Abrir janela do card e copiar seu "Task ID";                                                                                                       
-No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na descrição do card, caso não tenha acesso às funcionalidades do GitHub;
+No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na descrição, caso não tenha acesso às funcionalidades do GitHub;
 ![clickup_2](https://user-images.githubusercontent.com/74792203/137919792-f5f9aed5-01eb-423a-b842-d9b8aafe05d5.jpg)
 
 ## 2 - Git
