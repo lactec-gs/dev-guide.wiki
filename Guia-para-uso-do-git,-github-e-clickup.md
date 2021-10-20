@@ -76,6 +76,7 @@ FIX: Alterações.
 ![git_15](https://user-images.githubusercontent.com/74792203/137942447-08552c62-f808-4a1e-9c4c-5657151b4390.jpg)
 
 ### Enviando as alterações para o GitHub
+
 18. Uma vez feito o último commit da nova atividade poderemos enviar a branch para o servidor (Github). Para isto, executaremos o comando "**git push origin nome_da_branch**" no nosso caso, como mostra a figura a seguir:                                                                              
 ![git_16](https://user-images.githubusercontent.com/74792203/138032758-3557243f-b45c-49a5-87ca-addbe44472e7.jpg)
 
@@ -84,11 +85,15 @@ FIX: Alterações.
 
 ## 3 - GitHub
 
+### Criando o Pull Request
+
 20. Depois de enviado o código ao GitHub, vamos criar um Pull Request no GitHub, para que o código seja revisado e integrado na branch dev. Vamos acessar o página do projeto no GitHub e clicar na aba "**Pull Requests**". Nesta aba serão listados os PR abertos. E também poderá ser visualizada a mensagem "CU-4b9rmm had recent pushes 7 minutes ago", com a opção "**Compare & pull request**". Deveremos clicar nessa opção.
 ![github_1](https://user-images.githubusercontent.com/74792203/137945924-05dd9443-8a40-44dd-85e1-fbc622125a3e.jpg)
 
 21. Ao clicar na opção "**Compare & pull request**", será aberta a tela a seguir. Onde deveremos sempre selecionar as branches origem e destino, lembrando sempre que o destino deve ser sempre a branch dev. Deveremos também preencher o título do PR, o qual poderá conter a **TASK ID**, seguido do título da atividade no ClickUp. Em **reviewers **selecionar o desenvolvedor responsável por revisar seu código. E em Assignees clicar em **assign yourself**. E finalmente clicar em "**Create Pull Request**" Conforme mostra a figura a seguir:
 ![github_2](https://user-images.githubusercontent.com/74792203/137960727-47428ac9-6868-4047-81a2-c3d8a22256f9.jpg)
+
+### Card com status Em revisão
 
 22. Após criado o PR, podemos retornar ao click up e mover o card para "**In Review**", conforme mostra a figura a seguir:               
 ![clickup_3](https://user-images.githubusercontent.com/74792203/138032568-33dfe5c8-9ab5-43f2-97ab-f5584dc88f96.jpg)
