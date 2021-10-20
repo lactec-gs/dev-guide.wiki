@@ -26,7 +26,7 @@ No momento da criação do card no ClickUp solicitar a cópia do **TASK ID** na 
 6. Também garantir que a branch dev local esteja no mesmo ponto que a branch dev do GitHub (remotes/origin/dev);
 ![git_2](https://user-images.githubusercontent.com/74792203/137922099-266845ab-7870-440d-9c7c-1fc95d11f8b1.jpg)
 
-7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub, caso contrário pular para o **ítem 10**. 
+7. Caso a branch dev local não esteja no mesmo ponto da branch dev do GitHub executar os passos 8 e 9, caso contrário pular para o **passo 10**. 
 8. Selecionar **o commit** da branch dev do servidor e clicar com o botão direito do mouse, selecionando a opção "Create New Branch";              
 ![git_4](https://user-images.githubusercontent.com/74792203/137925180-f3df3ff4-9184-4bb5-9e9f-a42920fe88ec.jpg)
 
