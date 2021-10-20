@@ -1,5 +1,8 @@
 Caso você prefira usar o git por linha de comando, sem uma interface, poderemos utilizar os seguintes comandos:
 
+## git clone
+Com o comando git clone você clona um repositório para sua máquina. Uso `git clone [url]`. Por exemplo, caso você queria clonar o repositório deste projeto, você pode fazê-lo da seguinte forma: `git clone git@github.com:lactec-gs/dev-guide.git`
+
 ## git add 
 O comando git add pode ser usado para adicionar arquivos ao índice. Por exemplo, o seguinte comando irá adicionar um arquivo chamado temp.txt presente no diretório local para o índice:
 Uso: `git add temp.txt`
